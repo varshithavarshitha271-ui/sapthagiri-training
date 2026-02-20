@@ -1,0 +1,119 @@
+java
+
+count no of digit
+class Main {
+    public static void main(String[] args) {
+        int count=0;
+        int num=1234;
+        while(num!=0){
+  
+          count++;
+            num=num/10;
+        }
+        System.out.println("result="+count);
+    }
+}
+
+reverse of number 
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter the no");
+         int n=sc.nextInt();
+         int rev=0;
+        while(n!=0){
+             int d=n%10;
+            rev=rev*10+d;
+            n=n/10;
+        }
+        System.out.println("number is=" +rev);
+    }
+}
+
+amstrong
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a number =");
+       
+        int n=sc.nextInt();
+        int temp=n,sum=0;
+         int count=0;
+        while(temp!=0){
+  
+          count++;
+            temp=temp/10;
+        }
+        temp=n;
+        while(temp!=0){
+            int d=temp%10;
+            sum+=Math.pow(d,count);
+            temp=temp/10;
+        }
+        if(n==sum){
+        System.out.println("amstrong");
+    }else{
+        System.out.println("no amstrong");
+    }
+}
+}
+
+print * * * * *
+      * * * * *
+      * * * * *
+      * * * * *
+      * * * * *
+public class StarPattern {
+    public static void main(String[] args) {
+
+        for(int i = 1; i <= 5; i++) {          // Rows
+            for(int j = 1; j <= 5; j++) {      // Columns
+                System.out.print("* ");
+            }
+            System.out.println();              // Move to next line
+        }
+
+    }
+}
+
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+class Main {
+    public static void main(String[] args) {
+        for (int i=1;i<=5;i++){
+            for(int j=1;j<=i;j++){
+                System.out.print("* ");
+            }
+            System.out.print("\n");
+        } 
+    }
+}
+*****
+*   *
+*   *
+*   *
+*****
+class Main {
+    public static void main(String[] args) {
+        for (int i=1;i<=5;i++){
+            for(int j=1;j<=5;j++){
+                if(i==1||i==5||j==1||j==5){
+                System.out.print("*");
+            } else{
+            System.out.print(" ");
+        }
+        
+    }
+    System.out.println();
+        }
+    }   
+}
+
+
+
